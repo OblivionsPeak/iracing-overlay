@@ -1,0 +1,25 @@
+{
+  "100": {
+    "name": "Simulated GP Circuit",
+    "viewBox": "0 0 300 300",
+    "svgPath": "M 50 150 C 50 50, 150 50, 150 150 S 250 250, 250 150 C 250 50, 50 250, 50 150 Z",
+    "corners": [
+      { "pct": 0.12, "number": "1" },
+      { "pct": 0.28, "number": "2a" },
+      { "pct": 0.35, "number": "2b" },
+      { "pct": 0.50, "name": "Hairpin", "number": "3" },
+      { "pct": 0.70, "number": "4" },
+      { "pct": 0.92, "number": "5" }
+    ]
+  },
+  "164": {
+    "name": "Virginia International Raceway",
+    "corners": [
+      { "pct": 0.12, "name": "Horseshoe", "number": "1" },
+      { "pct": 0.28, "name": "Nascar Bend", "number": "3" },
+      { "pct": 0.65, "name": "Oak Tree", "number": "11" },
+      { "pct": 0.85, "name": "Roller Coaster", "number": "14" },
+      { "pct": 0.95, "name": "Hog Pen", "number": "17" }
+    ]
+  }
+}
